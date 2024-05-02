@@ -15,8 +15,8 @@ npm install verif
 **JsonFileCodeStore:** A built-in implementation of `CodeStore` that uses a JSON file. Simple and effective for quick setups.
 
 ## How It Works
-### Sending Verification Codes
-Email Verification
+Sending Verification Codes
+### Email Verification
 
 ```js
 const { createTransporter, sendMail } = require('verif');
@@ -28,7 +28,8 @@ const emailTransporter = createTransporter('smtp.example.com', 587, false, 'user
 sendMail(emailTransporter, 'from@example.com', 'to@example.com', 'Verify Your Account', 'Here is your verification code:', 'Thank you for choosing us!');
 ```
 
-SMS Verification with Twilio
+### SMS Verification with Twilio
+
 ```js
 const { sendTwilioMessage } = require('verif');
 
@@ -36,7 +37,8 @@ const { sendTwilioMessage } = require('verif');
 sendTwilioMessage('yourTwilioSID', 'yourTwilioToken', '+123456789', '+987654321');
 ```
 
-SMS Verification with Vonage
+### SMS Verification with Vonage
+
 ```js
 const { sendVonageMessage } = require('verif');
 
@@ -80,4 +82,4 @@ Verif is open-sourced under the MIT license. Feel free to use it in your project
 
 ***
 
-### Created with ❤️ by FlanZ. For more cool projects, follow me on GitHub!
+**Created with ❤️ by FlanZ. For more cool projects, follow me on GitHub!**
